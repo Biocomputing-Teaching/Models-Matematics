@@ -1,0 +1,27 @@
+---
+layout: default
+title: Blog
+description: Entrades sobre models matemàtics aplicats a la Biologia i la Biotecnologia.
+---
+<div class="page-shell shell">
+  <a class="back-link" href="{{ '/' | relative_url }}">
+    <span aria-hidden="true">←</span> Inici
+  </a>
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">Blog</p>
+      <h2>Entrades</h2>
+    </div>
+    <p>Explicacions pas a pas de models i tècniques que surten a classe, amb gràfics interactius.</p>
+  </div>
+  <div class="case-grid">
+    {% for post in site.posts %}
+    <a class="case-card" href="{{ post.url | relative_url }}">
+      <span class="lab-tag">{{ post.date | date: '%d/%m/%Y' }}</span>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.description }}</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>
+    {% endfor %}
+  </div>
+</div>

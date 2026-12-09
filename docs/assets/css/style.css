@@ -737,3 +737,120 @@ a { color: inherit; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Blog */
+.post-meta {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.post-lead {
+  color: var(--ink-soft);
+  font-size: 1.12rem;
+}
+
+.post .callout {
+  margin: 26px 0;
+  padding: 16px 20px;
+  border-left: 4px solid var(--green);
+  border-radius: 0 12px 12px 0;
+  background: var(--paper);
+}
+
+/* Explorador interactiu del model logístic */
+.logistic-explorer {
+  margin: 28px 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+}
+
+.logistic-explorer svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.lx-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-bottom: 10px;
+}
+
+.lx-r { display: inline-flex; }
+
+.lx-r button,
+.lx-play {
+  padding: 6px 12px;
+  border: 1px solid var(--green);
+  color: var(--green);
+  background: var(--white);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lx-r button:first-child { border-radius: 999px 0 0 999px; }
+.lx-r button:last-child { border-left: 0; border-radius: 0 999px 999px 0; }
+.lx-play { border-radius: 999px; }
+
+.lx-r button[aria-pressed="true"],
+.lx-play[aria-pressed="true"] {
+  color: var(--white);
+  background: var(--green);
+}
+
+.lx-slider {
+  display: inline-flex;
+  flex: 1 1 220px;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.lx-slider input { flex: 1; accent-color: var(--green); }
+.lx-slider output { min-width: 3ch; text-align: right; font-variant-numeric: tabular-nums; }
+
+.lx-legend {
+  margin: 0 0 4px;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+}
+
+.lx-key {
+  display: inline-block;
+  width: 18px;
+  margin: 0 4px 3px 10px;
+  vertical-align: middle;
+  border-top: 3px solid var(--green);
+}
+
+.lx-key-curve { margin-left: 0; }
+.lx-key-k { border-top: 2px dashed #2a9d8f; }
+.lx-key-asym { width: 0; height: 14px; border-top: 0; border-left: 2px solid #c0392b; }
+.lx-key-neg { border-top: 3px dotted #8aa39c; }
+
+.lx-status {
+  min-height: 3.2em;
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+}
+
+.lx-grid line { stroke: rgba(21, 51, 45, 0.09); }
+.lx-grid text,
+.lx-label { fill: var(--ink-soft); font-size: 12px; }
+.lx-label { font-style: italic; font-size: 14px; }
+.lx-axis { stroke: rgba(21, 51, 45, 0.45); }
+.lx-k { stroke: #2a9d8f; stroke-width: 2; stroke-dasharray: 7 5; }
+.lx-asym { stroke: #c0392b; stroke-width: 2; }
+.lx-curve { fill: none; stroke: var(--green); stroke-width: 3; stroke-linejoin: round; }
+.lx-curve.lx-neg { stroke: #8aa39c; stroke-dasharray: 2 5; stroke-linecap: round; }
+.lx-dot { fill: var(--orange); stroke: var(--white); stroke-width: 2; }
